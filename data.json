@@ -2119,6 +2119,16 @@
       "subcat": "Comida en el trabajo",
       "date": "2026-10-17",
       "note": ""
+    },
+    {
+      "id": 1792677181976,
+      "type": "gasto",
+      "desc": "gym",
+      "amount": 84000,
+      "cat": "Deportes",
+      "subcat": "Cuota gimnasio",
+      "date": "2026-10-22",
+      "note": ""
     }
   ],
   "cuotas": [
