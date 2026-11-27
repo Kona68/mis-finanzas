@@ -2129,6 +2129,186 @@
       "subcat": "Cuota gimnasio",
       "date": "2026-10-22",
       "note": ""
+    },
+    {
+      "id": 1795900000001,
+      "type": "ingreso",
+      "desc": "Sueldo",
+      "amount": 3850000,
+      "cat": "Salario",
+      "subcat": "Sueldo fijo",
+      "date": "2026-11-01",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000002,
+      "type": "gasto",
+      "desc": "Alquiler",
+      "amount": 800000,
+      "cat": "Casa",
+      "subcat": "Alquiler/Hipoteca",
+      "date": "2026-11-10",
+      "note": "subio a \"800 y pico\" (venia $761.235)"
+    },
+    {
+      "id": 1795900000003,
+      "type": "gasto",
+      "desc": "Expensas",
+      "amount": 219600,
+      "cat": "Casa",
+      "subcat": "Alquiler/Hipoteca",
+      "date": "2026-11-10",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000004,
+      "type": "gasto",
+      "desc": "Abl",
+      "amount": 26000,
+      "cat": "Casa",
+      "subcat": "Alquiler/Hipoteca",
+      "date": "2026-11-10",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000005,
+      "type": "gasto",
+      "desc": "Metrogas",
+      "amount": 63331,
+      "cat": "Facturas",
+      "subcat": "Gas",
+      "date": "2026-11-01",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000006,
+      "type": "gasto",
+      "desc": "Edenor",
+      "amount": 33653,
+      "cat": "Facturas",
+      "subcat": "Electricidad",
+      "date": "2026-11-02",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000007,
+      "type": "gasto",
+      "desc": "Personal",
+      "amount": 60000,
+      "cat": "Facturas",
+      "subcat": "Internet",
+      "date": "2026-11-07",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000008,
+      "type": "gasto",
+      "desc": "Celular",
+      "amount": 73000,
+      "cat": "Facturas",
+      "subcat": "Teléfono",
+      "date": "2026-11-01",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000009,
+      "type": "gasto",
+      "desc": "Meli",
+      "amount": 20990,
+      "cat": "Facturas",
+      "subcat": "Otros",
+      "date": "2026-11-01",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000010,
+      "type": "gasto",
+      "desc": "Realdebrid",
+      "amount": 27645,
+      "cat": "Facturas",
+      "subcat": "Otros",
+      "date": "2026-11-11",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000011,
+      "type": "gasto",
+      "desc": "Gym",
+      "amount": 84000,
+      "cat": "Deportes",
+      "subcat": "Cuota gimnasio",
+      "date": "2026-11-10",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000012,
+      "type": "gasto",
+      "desc": "Limpieza",
+      "amount": 40000,
+      "cat": "Casa",
+      "subcat": "Limpieza",
+      "date": "2026-11-11",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000013,
+      "type": "gasto",
+      "desc": "Psicologa",
+      "amount": 100000,
+      "cat": "Salud",
+      "subcat": "Médico",
+      "date": "2026-11-16",
+      "note": "2 sesiones"
+    },
+    {
+      "id": 1795900000014,
+      "type": "gasto",
+      "desc": "Corte",
+      "amount": 20000,
+      "cat": "Salud",
+      "subcat": "Higiene personal",
+      "date": "2026-11-25",
+      "note": "lo mismo de siempre"
+    },
+    {
+      "id": 1795900000015,
+      "type": "gasto",
+      "desc": "Supermercado",
+      "amount": 365946.67,
+      "cat": "Comida",
+      "subcat": "Supermercado",
+      "date": "2026-11-15",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000016,
+      "type": "gasto",
+      "desc": "Salidas",
+      "amount": 316666.67,
+      "cat": "Entretenimiento",
+      "subcat": "Citas",
+      "date": "2026-11-15",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000017,
+      "type": "gasto",
+      "desc": "Comida comprada",
+      "amount": 61619.67,
+      "cat": "Comida",
+      "subcat": "Comida en el trabajo",
+      "date": "2026-11-15",
+      "note": "Estimado"
+    },
+    {
+      "id": 1795900000018,
+      "type": "gasto",
+      "desc": "Farmacia",
+      "amount": 57123.33,
+      "cat": "Salud",
+      "subcat": "Remedios",
+      "date": "2026-11-15",
+      "note": "Estimado"
     }
   ],
   "cuotas": [
