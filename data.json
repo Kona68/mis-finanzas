@@ -2309,6 +2309,16 @@
       "subcat": "Remedios",
       "date": "2026-11-15",
       "note": "Estimado"
+    },
+    {
+      "id": 1796128341208,
+      "type": "gasto",
+      "desc": "Metrogas",
+      "amount": 34757,
+      "cat": "Facturas",
+      "subcat": "Gas",
+      "date": "2026-12-01",
+      "note": ""
     }
   ],
   "cuotas": [
@@ -2351,7 +2361,7 @@
       "fecha": "21 Ago",
       "total": 6,
       "pagadas": 3,
-      "monto": 18150.0,
+      "monto": 18150,
       "activa": true,
       "tarjetaId": "vs",
       "cat": "Viajes"
@@ -2362,7 +2372,7 @@
       "fecha": "20 Ago",
       "total": 3,
       "pagadas": 3,
-      "monto": 6673.0,
+      "monto": 6673,
       "activa": true,
       "tarjetaId": "vs",
       "cat": "Comida"
@@ -2626,7 +2636,7 @@
       "fecha": "28 May",
       "total": 6,
       "pagadas": 6,
-      "monto": 3135.0,
+      "monto": 3135,
       "activa": true,
       "tarjetaId": "mb",
       "cat": "Compras"
@@ -2637,7 +2647,7 @@
       "fecha": "23 May",
       "total": 6,
       "pagadas": 6,
-      "monto": 53990.0,
+      "monto": 53990,
       "activa": true,
       "tarjetaId": "mb",
       "cat": "Compras"
@@ -2737,7 +2747,7 @@
       "tarjetaId": "vs",
       "pagadas": 3,
       "total": 3,
-      "monto": 6673.0,
+      "monto": 6673,
       "fecha": "30 Ago",
       "cat": "Comida",
       "activa": true
@@ -2748,7 +2758,7 @@
       "tarjetaId": "vs",
       "pagadas": 3,
       "total": 3,
-      "monto": 6523.0,
+      "monto": 6523,
       "fecha": "05 Sep",
       "cat": "Comida",
       "activa": true
@@ -2793,7 +2803,7 @@
       "tarjetaId": "vs",
       "pagadas": 2,
       "total": 3,
-      "monto": 6673.0,
+      "monto": 6673,
       "fecha": "27 Sep",
       "cat": "Comida",
       "activa": true
@@ -2826,7 +2836,7 @@
       "tarjetaId": "vs",
       "pagadas": 2,
       "total": 3,
-      "monto": 6673.0,
+      "monto": 6673,
       "fecha": "04 Oct",
       "cat": "Comida",
       "activa": true
@@ -2848,7 +2858,7 @@
       "tarjetaId": "vs",
       "pagadas": 1,
       "total": 3,
-      "monto": 6499.0,
+      "monto": 6499,
       "fecha": "19 Oct",
       "cat": "Comida",
       "activa": true
