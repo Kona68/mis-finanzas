@@ -2329,6 +2329,16 @@
       "subcat": "Otros",
       "date": "2026-12-04",
       "note": ""
+    },
+    {
+      "id": 1796384772874,
+      "type": "gasto",
+      "desc": "Picaporte",
+      "amount": 20000,
+      "cat": "Casa",
+      "subcat": "Mantenimiento",
+      "date": "2026-12-04",
+      "note": ""
     }
   ],
   "cuotas": [
