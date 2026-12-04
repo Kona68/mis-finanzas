@@ -2319,6 +2319,16 @@
       "subcat": "Gas",
       "date": "2026-12-01",
       "note": ""
+    },
+    {
+      "id": 1796382909772,
+      "type": "gasto",
+      "desc": "Joda fin de año",
+      "amount": 30000,
+      "cat": "Entretenimiento",
+      "subcat": "Otros",
+      "date": "2026-12-04",
+      "note": ""
     }
   ],
   "cuotas": [
