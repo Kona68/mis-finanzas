@@ -2339,6 +2339,16 @@
       "subcat": "Mantenimiento",
       "date": "2026-12-04",
       "note": ""
+    },
+    {
+      "id": 1796402809533,
+      "type": "gasto",
+      "desc": "Edenor",
+      "amount": 8127.32,
+      "cat": "Facturas",
+      "subcat": "Electricidad",
+      "date": "2026-12-04",
+      "note": ""
     }
   ],
   "cuotas": [
