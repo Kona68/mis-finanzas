@@ -2326,7 +2326,7 @@
       "desc": "Joda fin de año",
       "amount": 30000,
       "cat": "Entretenimiento",
-      "subcat": "Otros",
+      "subcat": "Joda",
       "date": "2026-12-04",
       "note": ""
     },
@@ -2349,6 +2349,26 @@
       "subcat": "Electricidad",
       "date": "2026-12-04",
       "note": ""
+    },
+    {
+      "id": 1796507835284,
+      "type": "gasto",
+      "desc": "Salida joda",
+      "amount": 112000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Joda",
+      "date": "2026-12-05",
+      "note": "52 + 26 + 26 + 8"
+    },
+    {
+      "id": 1796507835285,
+      "type": "gasto",
+      "desc": "Uber joda",
+      "amount": 28000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Joda",
+      "date": "2026-12-05",
+      "note": "ida y vuelta, 10 + 18"
     }
   ],
   "cuotas": [
