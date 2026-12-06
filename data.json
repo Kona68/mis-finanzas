@@ -2369,6 +2369,16 @@
       "subcat": "Joda",
       "date": "2026-12-05",
       "note": "ida y vuelta, 10 + 18"
+    },
+    {
+      "id": 1796569200000,
+      "type": "gasto",
+      "desc": "Limpieza",
+      "amount": 50000.0,
+      "cat": "Casa",
+      "subcat": "Limpieza",
+      "date": "2026-12-06",
+      "note": ""
     }
   ],
   "cuotas": [
