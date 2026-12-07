@@ -2378,6 +2378,36 @@
       "cat": "Casa",
       "subcat": "Limpieza",
       "date": "2026-12-06",
+      "note": "Limpieza profunda, por eso subió el precio"
+    },
+    {
+      "id": 1796655600000,
+      "type": "gasto",
+      "desc": "Entrada River",
+      "amount": 42000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Eventos",
+      "date": "2026-12-07",
+      "note": ""
+    },
+    {
+      "id": 1796655600001,
+      "type": "gasto",
+      "desc": "Asado con amigos",
+      "amount": 30000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Salidas a comer",
+      "date": "2026-12-07",
+      "note": ""
+    },
+    {
+      "id": 1796655600002,
+      "type": "gasto",
+      "desc": "Fruta y verdura",
+      "amount": 5500.0,
+      "cat": "Comida",
+      "subcat": "Verdulería",
+      "date": "2026-12-07",
       "note": ""
     }
   ],
