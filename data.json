@@ -2419,6 +2419,16 @@
       "subcat": "Internet",
       "date": "2026-12-10",
       "note": ""
+    },
+    {
+      "id": 1796916903426,
+      "type": "gasto",
+      "desc": "Alquiler",
+      "amount": 821157,
+      "cat": "Casa",
+      "subcat": "Alquiler/Hipoteca",
+      "date": "2026-12-10",
+      "note": ""
     }
   ],
   "cuotas": [
