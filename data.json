@@ -2429,6 +2429,16 @@
       "subcat": "Alquiler/Hipoteca",
       "date": "2026-12-10",
       "note": ""
+    },
+    {
+      "id": 1796939326266,
+      "type": "gasto",
+      "desc": "Expensas",
+      "amount": 220000,
+      "cat": "Casa",
+      "subcat": "Alquiler/Hipoteca",
+      "date": "2026-12-10",
+      "note": ""
     }
   ],
   "cuotas": [
