@@ -2439,6 +2439,36 @@
       "subcat": "Alquiler/Hipoteca",
       "date": "2026-12-10",
       "note": ""
+    },
+    {
+      "id": 1797174000000,
+      "type": "gasto",
+      "desc": "Joda en Tandil",
+      "amount": 30000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Joda",
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": 1797174000001,
+      "type": "gasto",
+      "desc": "Fruta y verdura",
+      "amount": 10000.0,
+      "cat": "Comida",
+      "subcat": "Verdulería",
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": 1797174000002,
+      "type": "gasto",
+      "desc": "Kiosco",
+      "amount": 10000.0,
+      "cat": "Comida",
+      "subcat": "Almacén",
+      "date": "2026-12-13",
+      "note": "Chicle, Red Bull y gastos chicos"
     }
   ],
   "cuotas": [
