@@ -2469,6 +2469,16 @@
       "subcat": "Almacén",
       "date": "2026-12-13",
       "note": "Chicle, Red Bull y gastos chicos"
+    },
+    {
+      "id": 1797174000010,
+      "type": "gasto",
+      "desc": "Champán regalo de fin de año",
+      "amount": 70000.0,
+      "cat": "Regalos",
+      "subcat": "Otros",
+      "date": "2026-12-13",
+      "note": "Para todo el equipo, a medias con Benja; estos $70.000 son mi parte"
     }
   ],
   "cuotas": [
