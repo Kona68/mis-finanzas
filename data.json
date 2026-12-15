@@ -2479,6 +2479,26 @@
       "subcat": "Otros",
       "date": "2026-12-13",
       "note": "Para todo el equipo, a medias con Benja; estos $70.000 son mi parte"
+    },
+    {
+      "id": 1797346800000,
+      "type": "gasto",
+      "desc": "Farmacia",
+      "amount": 58000.0,
+      "cat": "Salud",
+      "subcat": "Remedios",
+      "date": "2026-12-15",
+      "note": "Aprendizaje: tenía la posibilidad de hacerlo en cuotas y no la usé. Es compra rutinaria, se repite todos los meses"
+    },
+    {
+      "id": 1797346800001,
+      "type": "gasto",
+      "desc": "Verdulería",
+      "amount": 10000.0,
+      "cat": "Comida",
+      "subcat": "Verdulería",
+      "date": "2026-12-15",
+      "note": ""
     }
   ],
   "cuotas": [
