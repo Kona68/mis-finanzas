@@ -2499,6 +2499,36 @@
       "subcat": "Verdulería",
       "date": "2026-12-15",
       "note": ""
+    },
+    {
+      "id": 1797519600000,
+      "type": "gasto",
+      "desc": "Vino",
+      "amount": 9100.0,
+      "cat": "Comida",
+      "subcat": "Alcohol",
+      "date": "2026-12-17",
+      "note": ""
+    },
+    {
+      "id": 1797519600001,
+      "type": "gasto",
+      "desc": "Corte de pelo",
+      "amount": 31000.0,
+      "cat": "Salud",
+      "subcat": "Higiene personal",
+      "date": "2026-12-17",
+      "note": ""
+    },
+    {
+      "id": 1797519600002,
+      "type": "gasto",
+      "desc": "Supermercado",
+      "amount": 2000.0,
+      "cat": "Comida",
+      "subcat": "Supermercado",
+      "date": "2026-12-16",
+      "note": "De memoria, compra chica"
     }
   ],
   "cuotas": [
