@@ -2538,6 +2538,15 @@
       "cat": "Entretenimiento",
       "subcat": "Citas",
       "date": "2026-12-18"
+    },
+    {
+      "id": 1797606000001,
+      "type": "gasto",
+      "desc": "Combustible",
+      "amount": 98000.0,
+      "cat": "Transporte",
+      "subcat": "Auto",
+      "date": "2026-12-18"
     }
   ],
   "cuotas": [
