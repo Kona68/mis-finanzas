@@ -2556,6 +2556,15 @@
       "cat": "Salud",
       "subcat": "Médico",
       "date": "2026-12-18"
+    },
+    {
+      "id": 1797606000003,
+      "type": "gasto",
+      "desc": "Empanada",
+      "amount": 17500.0,
+      "cat": "Comida",
+      "subcat": "Pedido de comida",
+      "date": "2026-12-18"
     }
   ],
   "cuotas": [
