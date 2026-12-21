@@ -2565,6 +2565,15 @@
       "cat": "Comida",
       "subcat": "Pedido de comida",
       "date": "2026-12-18"
+    },
+    {
+      "id": 1797865200000,
+      "type": "gasto",
+      "desc": "Gym",
+      "amount": 84000.0,
+      "cat": "Deportes",
+      "subcat": "Cuota gimnasio",
+      "date": "2026-12-21"
     }
   ],
   "cuotas": [
