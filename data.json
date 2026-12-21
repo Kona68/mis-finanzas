@@ -2574,6 +2574,33 @@
       "cat": "Deportes",
       "subcat": "Cuota gimnasio",
       "date": "2026-12-21"
+    },
+    {
+      "desc": "Gimnasio",
+      "amount": 40000.0,
+      "cat": "Deportes",
+      "subcat": "Cuota gimnasio",
+      "id": 1797865200001,
+      "type": "gasto",
+      "date": "2026-12-21"
+    },
+    {
+      "desc": "Chicle",
+      "amount": 1000.0,
+      "cat": "Comida",
+      "subcat": "Almacén",
+      "id": 1797865200002,
+      "type": "gasto",
+      "date": "2026-12-21"
+    },
+    {
+      "desc": "Powerade",
+      "amount": 2900.0,
+      "cat": "Comida",
+      "subcat": "Almacén",
+      "id": 1797865200003,
+      "type": "gasto",
+      "date": "2026-12-21"
     }
   ],
   "cuotas": [
