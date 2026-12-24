@@ -2601,6 +2601,35 @@
       "id": 1797865200003,
       "type": "gasto",
       "date": "2026-12-21"
+    },
+    {
+      "id": 1798124400000,
+      "type": "gasto",
+      "desc": "Regalo Tato y Ana",
+      "amount": 60000.0,
+      "cat": "Regalos",
+      "subcat": "Otros",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 1798124400001,
+      "type": "gasto",
+      "desc": "Cena con mi viejo",
+      "amount": 120000.0,
+      "cat": "Regalos",
+      "subcat": "Cumpleaños",
+      "date": "2026-12-24",
+      "note": "Regalo de cumpleaños"
+    },
+    {
+      "id": 1798124400002,
+      "type": "gasto",
+      "desc": "Compras varias",
+      "amount": 40000.0,
+      "cat": "Comida",
+      "subcat": "Supermercado",
+      "date": "2026-12-24",
+      "note": "Agua y otras cosas, monto aproximado"
     }
   ],
   "cuotas": [
