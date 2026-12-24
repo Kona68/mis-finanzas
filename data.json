@@ -2630,6 +2630,16 @@
       "subcat": "Supermercado",
       "date": "2026-12-24",
       "note": "Agua y otras cosas, monto aproximado"
+    },
+    {
+      "id": 1798124400003,
+      "type": "gasto",
+      "desc": "Regalo mi hermano y mi papá",
+      "amount": 1836000.0,
+      "cat": "Regalos",
+      "subcat": "Cumpleaños",
+      "date": "2026-12-24",
+      "note": "Cumpleaños, Navidad y todo junto para el año que viene. Pagado con Visa en un pago"
     }
   ],
   "cuotas": [
