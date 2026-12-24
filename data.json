@@ -2582,7 +2582,8 @@
       "subcat": "Cuota gimnasio",
       "id": 1797865200001,
       "type": "gasto",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "note": "Gimnasio en Misiones"
     },
     {
       "desc": "Chicle",
@@ -2640,6 +2641,15 @@
       "subcat": "Cumpleaños",
       "date": "2026-12-24",
       "note": "Cumpleaños, Navidad y todo junto para el año que viene. Pagado con Visa en un pago"
+    },
+    {
+      "id": 1798124400004,
+      "type": "gasto",
+      "desc": "Cerveza",
+      "amount": 30000.0,
+      "cat": "Comida",
+      "subcat": "Alcohol",
+      "date": "2026-12-24"
     }
   ],
   "cuotas": [
