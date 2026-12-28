@@ -2650,6 +2650,43 @@
       "cat": "Comida",
       "subcat": "Alcohol",
       "date": "2026-12-24"
+    },
+    {
+      "id": 1798470000000,
+      "type": "gasto",
+      "desc": "Agradecimiento a mi tía",
+      "amount": 220000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Otros",
+      "date": "2026-12-28",
+      "note": "Por todo el esfuerzo que hizo. Monto aproximado"
+    },
+    {
+      "id": 1798470000001,
+      "type": "gasto",
+      "desc": "Garrafa",
+      "amount": 32000.0,
+      "cat": "Comida",
+      "subcat": "Supermercado",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 1798470000002,
+      "type": "gasto",
+      "desc": "Fernet",
+      "amount": 11300.0,
+      "cat": "Comida",
+      "subcat": "Alcohol",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 1798470000003,
+      "type": "gasto",
+      "desc": "Asado con amigos",
+      "amount": 15000.0,
+      "cat": "Entretenimiento",
+      "subcat": "Salidas a comer",
+      "date": "2026-12-28"
     }
   ],
   "cuotas": [
