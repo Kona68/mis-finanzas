@@ -2697,6 +2697,24 @@
       "subcat": "Otros",
       "date": "2026-12-29",
       "note": "Cuota mensual"
+    },
+    {
+      "id": 1798642800000,
+      "type": "gasto",
+      "desc": "Regalo Tiziano",
+      "amount": 32000.0,
+      "cat": "Regalos",
+      "subcat": "Otros",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 1798642800001,
+      "type": "gasto",
+      "desc": "Combustible",
+      "amount": 50000.0,
+      "cat": "Transporte",
+      "subcat": "Combustible",
+      "date": "2026-12-30"
     }
   ],
   "cuotas": [
