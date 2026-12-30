@@ -2715,6 +2715,15 @@
       "cat": "Transporte",
       "subcat": "Combustible",
       "date": "2026-12-30"
+    },
+    {
+      "id": 1798642800002,
+      "type": "ingreso",
+      "desc": "Sueldo",
+      "amount": 4057128.0,
+      "cat": "Salario",
+      "subcat": "Sueldo fijo",
+      "date": "2026-12-30"
     }
   ],
   "cuotas": [
@@ -2998,7 +3007,7 @@
       "desc": "Decathlon",
       "fecha": "21 Ago",
       "total": 6,
-      "pagadas": 3,
+      "pagadas": 4,
       "monto": 9966.66,
       "activa": true,
       "tarjetaId": "mb",
@@ -3009,7 +3018,7 @@
       "desc": "Merpago*Leavalle",
       "fecha": "01 Ago",
       "total": 9,
-      "pagadas": 4,
+      "pagadas": 5,
       "monto": 1888.77,
       "activa": true,
       "tarjetaId": "mb",
@@ -3020,7 +3029,7 @@
       "desc": "Merpago*Mercadolibre",
       "fecha": "29 Jun",
       "total": 9,
-      "pagadas": 5,
+      "pagadas": 6,
       "monto": 17309.88,
       "activa": true,
       "tarjetaId": "mb",
