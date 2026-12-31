@@ -2724,6 +2724,16 @@
       "cat": "Salario",
       "subcat": "Sueldo fijo",
       "date": "2026-12-30"
+    },
+    {
+      "id": 1798642800003,
+      "type": "gasto",
+      "desc": "Vino",
+      "amount": 26000.0,
+      "cat": "Comida",
+      "subcat": "Alcohol",
+      "date": "2026-12-30",
+      "note": "Para la cena"
     }
   ],
   "cuotas": [
@@ -3301,6 +3311,17 @@
       "cat": "Compras",
       "activa": true,
       "pagaSelecta": true
+    },
+    {
+      "id": 1798642800004,
+      "desc": "Service y cambio de aceite del auto",
+      "tarjetaId": "vb",
+      "pagadas": 0,
+      "total": 3,
+      "monto": 63333.33,
+      "fecha": "30 Dic",
+      "cat": "Transporte",
+      "activa": true
     }
   ],
   "tarjetas": [
